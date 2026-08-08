@@ -1,0 +1,8 @@
+{
+  "name": "engse203-student-labs-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:pages": "npm --prefix ./engse203-student-labs--student-id--main run build:pages"
+  }
+}
