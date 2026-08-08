@@ -17,3 +17,4 @@
     "verify:lab": "node scripts/verify-repository.mjs --week"
   }
 }
+
